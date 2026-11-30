@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-11-30T06:15:58.932Z",
+  "saved_at_iso": "2026-11-30T06:17:25.860Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -969,8 +969,12 @@
       "Large classic plant-based veg supreme (Pizza Hut),1642,37,21,7.9,12.00,Pizza Hut,",
       "Large pan plant-based veg supreme (Pizza Hut),2186,40,16,8.6,12.00,Pizza Hut,"
     ],
-    "restaurantItemsText": "",
-    "restaurantDate": "",
+    "restaurantItemsText": [
+      "Cambridge food",
+      "",
+      ""
+    ],
+    "restaurantDate": "2026-11-30",
     "prepText": [
       "Diet Plant protein drink,92,0.2,0.1,0.86,0.93,other,",
       "Lotus Biscoff,74,1.2,6,0.14,0.11,other,",
