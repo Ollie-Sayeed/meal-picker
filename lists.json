@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-01T19:57:49.317Z",
+  "saved_at_iso": "2026-12-01T19:58:05.319Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -1014,8 +1014,9 @@
     "snacksTodayText": [
       "Ready salted,136,0.8,0.5,0.5,0.18,Sainsbury's,",
       "McCoy's Cheddar and onion,132,0.6,0.6,0.24,0.39,other,",
-      "Onion rings,94,0.4,1.1,0.22,0.2,Sainsbury's,",
-      "Advent chocolate,20,0.9,1,0,0,other,"
+      "Advent chocolate,20,0.9,1,0,0,other,",
+      "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,",
+      ""
     ],
     "proteinSaltVersion": "low",
     "sortMode": "item_count",
