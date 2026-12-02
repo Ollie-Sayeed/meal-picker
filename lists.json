@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-02T06:35:11.624Z",
+  "saved_at_iso": "2026-12-02T20:12:54.993Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -979,17 +979,7 @@
       "Half large chips with full curry sauce (The Captain’s),450,2,3.9,1.4,5.23,The Captain’s,",
       "Chip butty (The Captain’s),400,2,3,0.9,3.5,The Captain’s,",
       "Battered Mars bar (The Captain’s),350,5,28,0.3,3,The Captain’s,",
-      "Ten onion rings (The Captain’s),300,1.5,3,0.8,2.95,The Captain’s,",
-      "Savoury straw (market),120,3.5,0.5,0.3,1.5,market,",
-      "Four savoury straws (market),480,14,2,1.2,5,market,",
-      "Savoury scone (market),230,5,2,0.7,2.5,market,",
-      "Vegetable samosa (market),150,1,1.5,0.4,2,market,",
-      "Pain au chocolat (market),260,7,8,0.4,2.5,market,",
-      "Croissant (market),220,6,3,0.4,2.2,market,",
-      "Six inch tomato and savoury focaccia (market),300,3,3,0.9,3,market,",
-      "Six inch garlic and savoury focaccia (market),320,4,1.5,0.9,3,market,",
-      "Six inch onion and savoury focaccia (market),320,3.5,3,0.9,3,market,",
-      "Nine inch onion and savoury focaccia (market),600,6.5,5.5,1.7,5,market,"
+      "Ten onion rings (The Captain’s),300,1.5,3,0.8,2.95,The Captain’s,"
     ],
     "restaurantDate": "2026-12-02",
     "prepText": [
