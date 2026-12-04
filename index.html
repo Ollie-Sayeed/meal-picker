@@ -40,6 +40,7 @@ textarea#snackItemsText{min-height:140px;}
 .hint{color:var(--muted);font-size:12px;margin-top:4px;}
 .inline-fields{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;}
 .inline-fields>div{min-width:120px;}
+.inline-fields:has(> .sort-field){padding-bottom:20px;row-gap:22px;}
 input[type="number"],select,.picker-input{
   padding:6px 8px;border-radius:8px;border:1px solid var(--border);
   background:#fff;color:var(--text);font-size:13px;width:100%;box-sizing:border-box;
@@ -366,7 +367,9 @@ tr.group-summary{ cursor: pointer; }
               </div>
             </div>
           </div>
-          <div>
+          <!-- Protein powder option retired (Dec 2026): hidden, code kept. To bring it back,
+               remove style="display:none" here and set PROTEIN_POWDER_ENABLED = true. -->
+          <div style="display:none">
             <label class="small" for="proteinCheck">Protein powder</label>
             <div class="checkbox-label" style="margin-top:4px;font-size:12px;">
               <input id="proteinCheck" type="checkbox">
@@ -417,8 +420,9 @@ tr.group-summary{ cursor: pointer; }
           <label class="field-label" for="kcalInput">Calories remaining (kcal)</label>
           <input id="kcalInput" type="number" step="1">
         </div>
-        <div>
+        <div class="sort-field" style="position:relative;">
           <span class="field-label">Choose the top results by</span>
+          <label class="checkbox-label" style="font-size:12px;margin-bottom:4px;"><input id="treatCombosAsSingleCheck" type="checkbox" checked><span>Treat combinations as single items</span></label>
           <label class="checkbox-label" style="font-size:12px;"><input id="prioritiseRestaurantCheck" type="checkbox" checked><span>Prioritise restaurant food</span></label>
           <label class="checkbox-label" style="font-size:12px;margin:4px 0 6px;"><input id="prioritisePrepCheck" type="checkbox" checked><span>Prioritise pre-purchased items</span></label>
           <label class="small" for="sortMode">then</label>
@@ -426,8 +430,7 @@ tr.group-summary{ cursor: pointer; }
             <option value="item_count" selected>Item count</option>
             <option value="price">Price</option>
           </select>
-          <label class="checkbox-label" style="font-size:12px;margin-top:6px;"><input id="treatCombosAsSingleCheck" type="checkbox" checked><span>Treat combinations as single items</span></label>
-          <div class="hint">Results are always shown in price order.</div>
+          <div class="hint" style="position:absolute;left:0;top:100%;white-space:nowrap;">Results are always shown in price order.</div>
         </div>
 <div>
           <label class="field-label" for="nutrientSlack">Nutrition leeway</label>
@@ -1561,6 +1564,9 @@ const BREAKFAST_OPTIONS = [
   }
 ];
 
+// Protein powder breakfast add-on is retired: its controls are hidden and it is never applied.
+// Set to true (and unhide the controls in the Breakfast section) to resurrect it.
+const PROTEIN_POWDER_ENABLED = false;
 const BREAKFAST_PROTEIN_OPTIONS = {
   low: {
     id: "protein_powder_low_salt",
@@ -4451,7 +4457,7 @@ async function runSearch(){
   const unlimitedNutrition = (nutrientSlackStr === "none");
 
   const breakfastSelectVal=document.getElementById("breakfastSelect").value;
-  const proteinChecked=document.getElementById("proteinCheck").checked;
+  const proteinChecked=PROTEIN_POWDER_ENABLED && document.getElementById("proteinCheck").checked;
   const proteinSaltVersionEl=document.getElementById("proteinSaltVersion");
   const proteinSaltVersion=(proteinSaltVersionEl && proteinSaltVersionEl.value === "high") ? "high" : "low";
 
