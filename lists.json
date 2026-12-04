@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-04T20:34:05.638Z",
+  "saved_at_iso": "2026-12-04T20:34:57.738Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -995,8 +995,7 @@
       "Ready salted,136,0.8,0.5,0.5,0.18,Sainsbury's,",
       "McCoy's Cheddar and onion,132,0.6,0.6,0.24,0.39,other,",
       "Advent chocolate,20,0.9,1,0,0,other,",
-      "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,",
-      ""
+      "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,"
     ],
     "proteinSaltVersion": "low",
     "sortMode": "price",
