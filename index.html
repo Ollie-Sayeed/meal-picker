@@ -798,6 +798,46 @@ function expandRowsWithOliveOilVariants(rows){
   return out;
 }
 
+// NAAN PAIRS: single naans are sold in packs of two, so every single-naan row gets a
+// doubled "… x2" sibling (kcal, nutrition and price all doubled). Rows already carrying a
+// pack count (e.g. "Mini plain naans x4") are left alone. Spread is added afterwards as usual,
+// so "… x2 with spread" carries the same single spread allowance as a single naan.
+function isSingleNaanName(name){
+  const base = normalizedBaseNameForRules(name);
+  if(!/\bnaans?\b/.test(base)) return false;
+  if(/\bx\s*\d+\b/.test(base)) return false;
+  if(isSpreadVariantName(name) || isAvocadoVariantName(name) || isWithOliveOilName(name)) return false;
+  return true;
+}
+
+function cloneAsNaanPair(item){
+  if(!item || !item.name || !isSingleNaanName(item.name)) return null;
+  const parts = splitTrailingShopSuffix(item.name);
+  const dbl = v => (typeof v === "number" && !isNaN(v)) ? Math.round(v * 2 * 100) / 100 : v;
+  const out = {...item};
+  out.name = `${parts.base} x2${parts.suffix ? ` ${parts.suffix}` : ""}`.trim();
+  out.calories_kcal = dbl(item.calories_kcal);
+  out.price_gbp = dbl(item.price_gbp);
+  out.sat_fat_g = dbl(item.sat_fat_g);
+  out.sugars_g = dbl(item.sugars_g);
+  out.salt_g = dbl(item.salt_g);
+  out._naan_pair_parent_name = item.name;
+  return out;
+}
+
+function expandRowsWithNaanPairs(rows){
+  const out = [];
+  const seen = new Set();
+  const keyOf = r => `${r.name}||${r.shop||""}||${r.calories_kcal}||${isNaN(r.price_gbp)?"":r.price_gbp}`;
+  for(const row of (rows || [])){
+    if(!row || !row.name) continue;
+    if(!seen.has(keyOf(row))){ seen.add(keyOf(row)); out.push(row); }
+    const pair = cloneAsNaanPair(row);
+    if(pair && !seen.has(keyOf(pair))){ seen.add(keyOf(pair)); out.push(pair); }
+  }
+  return out;
+}
+
 function expandRowsWithSpreadVariants(rows){
   const out = [];
   const seen = new Set();
@@ -1638,6 +1678,9 @@ function readItemsFromText(text, opts){
     }
   }
 
+  if(options.enableNaanPairs){
+    rows = expandRowsWithNaanPairs(rows);
+  }
   if(options.enableOliveOilVariants){
     rows = expandRowsWithOliveOilVariants(rows);
   }
@@ -4407,7 +4450,7 @@ async function runSearch(){
     statusNoteEl.textContent = "Higher exercise day.";
   }
 
-  let itemsArray=readItemsFromText(itemsText, {enableSpreadVariants:true, enableAvocadoVariants:true, enableOliveOilVariants:true});
+  let itemsArray=readItemsFromText(itemsText, {enableSpreadVariants:true, enableAvocadoVariants:true, enableOliveOilVariants:true, enableNaanPairs:true});
   let snackItemsArray=readItemsFromText(snackItemsText, {enableSpreadVariants:false, enableOliveOilVariants:false});
   let nutsItemsArray=markRowsAsNutBox(readItemsFromText(nutsItemsText, {enableSpreadVariants:false, enableOliveOilVariants:false}));
   let cerealItemsArray=markRowsAsCereal(readItemsFromText(cerealItemsText, {enableSpreadVariants:false, enableOliveOilVariants:false}));
