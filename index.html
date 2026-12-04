@@ -426,6 +426,7 @@ tr.group-summary{ cursor: pointer; }
             <option value="item_count" selected>Item count</option>
             <option value="price">Price</option>
           </select>
+          <label class="checkbox-label" style="font-size:12px;margin-top:6px;"><input id="treatCombosAsSingleCheck" type="checkbox" checked><span>Treat combinations as single items</span></label>
           <div class="hint">Results are always shown in price order.</div>
         </div>
 <div>
@@ -952,6 +953,7 @@ function collectPersistedState(){
     sortMode: getVal("sortMode") || "item_count",
     prioritiseRestaurant: !!(document.getElementById("prioritiseRestaurantCheck") && document.getElementById("prioritiseRestaurantCheck").checked),
     prioritisePrep: !!(document.getElementById("prioritisePrepCheck") && document.getElementById("prioritisePrepCheck").checked),
+    treatCombosAsSingle: !!(document.getElementById("treatCombosAsSingleCheck") && document.getElementById("treatCombosAsSingleCheck").checked),
     requirePrepCheck: !!(document.getElementById("requirePrepCheck") && document.getElementById("requirePrepCheck").checked),
     includeOliveOilCheck: !!(document.getElementById("includeOliveOilCheck") && document.getElementById("includeOliveOilCheck").checked),
     includeSpreadCheck: !!(document.getElementById("includeSpreadCheck") && document.getElementById("includeSpreadCheck").checked),
@@ -991,6 +993,8 @@ function applyPersistedState(st){
   if(prioritiseRestaurantEl) prioritiseRestaurantEl.checked = (st.prioritiseRestaurant == null ? true : !!st.prioritiseRestaurant);
   const prioritisePrepEl = document.getElementById("prioritisePrepCheck");
   if(prioritisePrepEl) prioritisePrepEl.checked = (st.prioritisePrep == null ? true : !!st.prioritisePrep);
+  const treatCombosEl = document.getElementById("treatCombosAsSingleCheck");
+  if(treatCombosEl) treatCombosEl.checked = (st.treatCombosAsSingle == null ? true : !!st.treatCombosAsSingle);
   const requirePrepCheckEl = document.getElementById("requirePrepCheck");
   if(requirePrepCheckEl) requirePrepCheckEl.checked = !!st.requirePrepCheck;
   const includeOliveOilCheckEl = document.getElementById("includeOliveOilCheck");
@@ -1042,7 +1046,7 @@ function scheduleSave(){
 function wirePersistence(){
   const restaurantEl = document.getElementById("restaurantItemsText");
   if(restaurantEl) restaurantEl.addEventListener("input", ()=>{ restaurantDay = restaurantEl.value.trim() ? todayStr() : ""; });
-  const ids = ["itemsText","snackItemsText","nutsItemsText","cerealItemsText","fastFoodItemsText","restaurantItemsText","prepText","frozenText","snacksTodayText","proteinSaltVersion","sortMode","prioritiseRestaurantCheck","prioritisePrepCheck","requirePrepCheck","includeOliveOilCheck","includeSpreadCheck","includeAvocadoCheck"];
+  const ids = ["itemsText","snackItemsText","nutsItemsText","cerealItemsText","fastFoodItemsText","restaurantItemsText","prepText","frozenText","snacksTodayText","proteinSaltVersion","sortMode","prioritiseRestaurantCheck","prioritisePrepCheck","treatCombosAsSingleCheck","requirePrepCheck","includeOliveOilCheck","includeSpreadCheck","includeAvocadoCheck"];
   for(const id of ids){
     const el=document.getElementById(id);
     if(!el) continue;
@@ -2849,15 +2853,18 @@ function computeEffectiveItemCount(names, tagMap){
   return eff < 1 ? 1 : Math.round(eff * 10) / 10;
 }
 
-function computeItemCount(row){
-  if(row && typeof row.eff_item_count==="number") return row.eff_item_count;
+// useEffective (default true): rule-governed combinations (e.g. houmous + pittas) count as one item.
+// Off: every listed item counts separately.
+function computeItemCount(row, useEffective){
+  if(useEffective !== false && row && typeof row.eff_item_count==="number") return row.eff_item_count;
   const s=row.non_locked_items||"";
   if(!s)return 0;
   return s.split(" + ").length;
 }
 
 // Choosing which results make the top N.
-// sortSpec = {by:"price"|"item_count", prioritiseRestaurant, prioritisePrep}.
+// sortSpec = {by:"price"|"item_count", prioritiseRestaurant, prioritisePrep, treatCombosAsSingle}.
+// treatCombosAsSingle (default true) decides how item count is measured, whichever way it is used.
 // Ticked priorities rank first (restaurant food, then pre-purchased items), then the
 // dropdown choice, then the other measure, then higher calories.
 function sortResultsArray(arr,sortSpec,prepNameSet,restaurantNameSet){
@@ -2881,7 +2888,8 @@ function sortResultsArray(arr,sortSpec,prepNameSet,restaurantNameSet){
   const keys = [];
   if(spec.prioritiseRestaurant) keys.push((a,b)=>(hasAnyRestaurant(b)?1:0) - (hasAnyRestaurant(a)?1:0));
   if(spec.prioritisePrep) keys.push((a,b)=>(hasAnyPrep(b)?1:0) - (hasAnyPrep(a)?1:0));
-  const byCount = (a,b)=>computeItemCount(a) - computeItemCount(b);
+  const useEffective = spec.treatCombosAsSingle !== false;
+  const byCount = (a,b)=>computeItemCount(a, useEffective) - computeItemCount(b, useEffective);
   const byPrice = (a,b)=>price(a) - price(b);
   if(spec.by==="item_count"){ keys.push(byCount, byPrice); }
   else{ keys.push(byPrice, byCount); }
@@ -4436,7 +4444,8 @@ async function runSearch(){
   const sortMode={
     by: (document.getElementById("sortMode").value==="price") ? "price" : "item_count",
     prioritiseRestaurant: !!document.getElementById("prioritiseRestaurantCheck").checked,
-    prioritisePrep: !!document.getElementById("prioritisePrepCheck").checked
+    prioritisePrep: !!document.getElementById("prioritisePrepCheck").checked,
+    treatCombosAsSingle: !!document.getElementById("treatCombosAsSingleCheck").checked
   };
   const nutrientSlackStr=document.getElementById("nutrientSlack").value||"0";
   const unlimitedNutrition = (nutrientSlackStr === "none");
