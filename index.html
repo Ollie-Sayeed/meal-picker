@@ -798,24 +798,32 @@ function expandRowsWithOliveOilVariants(rows){
   return out;
 }
 
-// NAAN PAIRS: single naans are sold in packs of two, so every single-naan row gets a
-// doubled "… x2" sibling (kcal, nutrition and price all doubled). Rows already carrying a
-// pack count (e.g. "Mini plain naans x4") are left alone. Spread is added afterwards as usual,
-// so "… x2 with spread" carries the same single spread allowance as a single naan.
-function isSingleNaanName(name){
+// NAAN PAIRS / FULL PACKS: single naans are sold in packs of two, so every single-naan row
+// gets a doubled "… x2" sibling, and half-pack roti rows ("Spiced rotis x2", sold four to a
+// pack) get a doubled "… x4" sibling (kcal, nutrition and price all doubled). Naan rows already
+// carrying a pack count (e.g. "Mini plain naans x4") are left alone. Spread is added afterwards
+// as usual, so a doubled row "… with spread" carries the same single spread allowance.
+function getFullPackName(name){
+  const parts = splitTrailingShopSuffix(name);
   const base = normalizedBaseNameForRules(name);
-  if(!/\bnaans?\b/.test(base)) return false;
-  if(/\bx\s*\d+\b/.test(base)) return false;
-  if(isSpreadVariantName(name) || isAvocadoVariantName(name) || isWithOliveOilName(name)) return false;
-  return true;
+  if(isSpreadVariantName(name) || isAvocadoVariantName(name) || isWithOliveOilName(name)) return null;
+  const suffix = parts.suffix ? ` ${parts.suffix}` : "";
+  if(/\bnaans?\b/.test(base) && !/\bx\s*\d+\b/.test(base)){
+    return `${parts.base} x2${suffix}`.trim();
+  }
+  if(/\brotis?\b/.test(base) && /\bx\s*2$/.test(base)){
+    return `${parts.base.replace(/\bx\s*2$/i, "x4")}${suffix}`.trim();
+  }
+  return null;
 }
 
 function cloneAsNaanPair(item){
-  if(!item || !item.name || !isSingleNaanName(item.name)) return null;
-  const parts = splitTrailingShopSuffix(item.name);
+  if(!item || !item.name) return null;
+  const packName = getFullPackName(item.name);
+  if(!packName) return null;
   const dbl = v => (typeof v === "number" && !isNaN(v)) ? Math.round(v * 2 * 100) / 100 : v;
   const out = {...item};
-  out.name = `${parts.base} x2${parts.suffix ? ` ${parts.suffix}` : ""}`.trim();
+  out.name = packName;
   out.calories_kcal = dbl(item.calories_kcal);
   out.price_gbp = dbl(item.price_gbp);
   out.sat_fat_g = dbl(item.sat_fat_g);
