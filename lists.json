@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-04T20:49:46.972Z",
+  "saved_at_iso": "2026-12-04T21:08:39.081Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -998,7 +998,7 @@
       "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,"
     ],
     "proteinSaltVersion": "low",
-    "sortMode": "item_count",
+    "sortMode": "price",
     "prioritiseRestaurant": false,
     "prioritisePrep": false,
     "treatCombosAsSingle": false,
