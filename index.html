@@ -4648,6 +4648,20 @@ async function runSearch(){
     restaurantItemsArray = restaurantItemsArray.filter(passesPrepCollapseCategoryRestriction);
   }
 
+  // Naan stock rule: if any naan is pre-purchased, eat it before buying more naan.
+  // Only the exact pre-purchased naan family stays available (plus its spread sibling);
+  // its generated "… x2" pack and every other naan are not suggested for purchase.
+  const isNaanRowForPrep = it => /\bnaans?\b/.test(String((it && (it._base_name || it.name)) || "").toLowerCase());
+  const prepNaanFamilyKeys = new Set((prepArray || []).filter(isNaanRowForPrep).map(getPrepCollapseCategoryFamilyKey).filter(Boolean));
+  if(prepNaanFamilyKeys.size){
+    const passesPrepNaanRestriction = it => !isNaanRowForPrep(it) || prepNaanFamilyKeys.has(getPrepCollapseCategoryFamilyKey(it));
+    itemsArray = itemsArray.filter(passesPrepNaanRestriction);
+    nutsItemsArray = nutsItemsArray.filter(passesPrepNaanRestriction);
+    cerealItemsArray = cerealItemsArray.filter(passesPrepNaanRestriction);
+    fastFoodItemsArray = fastFoodItemsArray.filter(passesPrepNaanRestriction);
+    restaurantItemsArray = restaurantItemsArray.filter(passesPrepNaanRestriction);
+  }
+
   if(allowFastFood){
     itemsArray = itemsArray.concat(fastFoodItemsArray);
   }
