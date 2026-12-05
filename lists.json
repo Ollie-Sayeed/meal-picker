@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-05T11:42:46.224Z",
+  "saved_at_iso": "2026-12-05T21:47:11.236Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -988,6 +988,7 @@
     ],
     "frozenText": [
       "Frozen chopped spinach,20,0.1,0.4,0.08,0.14,Sainsbury's,",
+      "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
       ""
     ],
     "snacksTodayText": [
@@ -1000,6 +1001,7 @@
     "sortMode": "item_count",
     "prioritiseRestaurant": false,
     "prioritisePrep": false,
+    "treatCombosAsSingle": true,
     "requirePrepCheck": false,
     "includeOliveOilCheck": false,
     "includeSpreadCheck": false,
