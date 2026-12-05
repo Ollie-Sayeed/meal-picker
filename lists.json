@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-05T22:12:01.494Z",
+  "saved_at_iso": "2026-12-05T22:15:00.061Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -344,6 +344,7 @@
       "Squeaky Bean spinach and basil tofu slices,174,0.72,2.56,1.12,2.5,Sainsbury’s,",
       "Squeaky Bean red pepper and tomato tofu slices,190,0.88,3.44,1.2,2.5,Sainsbury’s,",
       "Vivera plant-based steak,504,10.56,5.76,2.4,3.85,Tesco,",
+      "Juicy Marbles plant-based steak,",
       "Spice Tailor Thai massaman curry sauce,484,35.75,7.7,2.34,3.85,Sainsbury’s,",
       "Spice Tailor Indonesian peanut satay sauce,542,24.48,17.33,1.1,3.95,Sainsbury’s,",
       "Spice Tailor Thai red curry sauce,450,31.8,12.4,4.3,3.85,Sainsbury’s,",
@@ -1005,6 +1006,7 @@
     "sortMode": "item_count",
     "prioritiseRestaurant": false,
     "prioritisePrep": false,
+    "treatCombosAsSingle": true,
     "requirePrepCheck": false,
     "includeOliveOilCheck": false,
     "includeSpreadCheck": true,
