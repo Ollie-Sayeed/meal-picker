@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-05T22:03:33.119Z",
+  "saved_at_iso": "2026-12-05T22:10:31.529Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -985,6 +985,7 @@
       "Caramelised biscuit boulders,381,0.3,18.7,0.5,0.59,Sainsbury's,",
       "Plant Pioneers spicy bean burgers x2,414,1.4,6,1.22,0.85,Sainsbury's,",
       "Sainsbury's honey roasted cashews,296,3.45,6.85,0.155,0.95,Sainsbury's,",
+      "Juicy Marbles steak and butter",
       ""
     ],
     "frozenText": [
@@ -1004,7 +1005,6 @@
     "sortMode": "item_count",
     "prioritiseRestaurant": false,
     "prioritisePrep": false,
-    "treatCombosAsSingle": false,
     "requirePrepCheck": false,
     "includeOliveOilCheck": false,
     "includeSpreadCheck": true,
