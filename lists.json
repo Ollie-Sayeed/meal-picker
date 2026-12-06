@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-06T21:33:32.697Z",
+  "saved_at_iso": "2026-12-06T21:33:39.567Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -393,7 +393,7 @@
       "Watercress spinach and rocket,16,0.4,0.4,0.08,1.35,Tesco,",
       "Tesco watercress,12,0.4,0.4,0.16,1.4,Tesco,",
       "Beetroot salad,50,0.25,2.25,0.125,0.73,Tesco,",
-      "Bagels x2,",
+      "Bagels x2,460,1.6,8.8,1.06,0.76,other,",
       "Seeded bagels x2,470,0.6,8.2,1.02,0.80,Tesco,",
       "Bagels x2,462,0.4,6.8,0.98,0.8,Tesco,",
       "Warburtons bagels x2,414,1,10.2,1.28,0.76,other,",
