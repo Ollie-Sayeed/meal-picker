@@ -544,7 +544,7 @@ function isHoumousLikeText(n){
   return /houmous|hummus|humous|baba ?ganoush/.test(String(n || "").toLowerCase());
 }
 
-// Oatcakes can take houmous only in its minus-olive-oil form.
+// Oatcakes can take houmous, but not one whose name says "with olive oil" when combined.
 function isOatcakesText(n){
   return /oat ?cakes/.test(String(n || "").toLowerCase());
 }
@@ -2149,7 +2149,7 @@ function tagItem(name){
     // Plain breads that can take avocado can also license houmous. Spread and
     // avocado variants are deliberately excluded by isAvocadoableName().
     is_houmous_licensing_bread: isAvocadoableName(base),
-    // Oatcakes license houmous too, but only the minus-olive-oil version.
+    // Oatcakes license houmous too, except houmous named "... with olive oil".
     is_oatcakes: isOatcakesText(n) && !isHoumousLikeText(n),
     is_avocado_variant: has_avocado_in_name,
     is_freestanding_avocado: (/\bavocados?\b/.test(n) && !has_avocado_in_name),
@@ -2215,6 +2215,7 @@ function tagItem(name){
     // spreads & dips
     is_olive_spread: n.includes("olive spread"),
     is_houmous: (!isMezzeRainbowHoumousSaladBowlName(raw) && isHoumousLikeText(n) && !n.includes("wrap")),
+    is_houmous_with_olive_oil: (!isMezzeRainbowHoumousSaladBowlName(raw) && isHoumousLikeText(n) && !n.includes("wrap") && isWithOliveOilName(raw)),
     is_houmous_without_olive_oil: (CURRENT_OLIVE_OIL_LESS_HOUMOUS_DISPLAY_NAMES && (CURRENT_OLIVE_OIL_LESS_HOUMOUS_DISPLAY_NAMES.has(raw.trim()) || CURRENT_OLIVE_OIL_LESS_HOUMOUS_DISPLAY_NAMES.has(base.trim()))),
     is_salad: isSaladName(raw),
     is_cereal: (CURRENT_CEREAL_DISPLAY_NAMES && (CURRENT_CEREAL_DISPLAY_NAMES.has(raw.trim()) || CURRENT_CEREAL_DISPLAY_NAMES.has(base.trim()))),
@@ -2280,7 +2281,7 @@ function tagItem(name){
   // A restaurant dish like "Houmous with pitta" is a complete meal: it isn't houmous, pitta
   // or bread, so it stands alone and doesn't license anything houmous/pitta would.
   if(CURRENT_RESTAURANT_NAMES.has(raw.trim()) && isHoumousLikeText(n)){
-    tags.is_houmous = false; tags.is_houmous_without_olive_oil = false;
+    tags.is_houmous = false; tags.is_houmous_with_olive_oil = false; tags.is_houmous_without_olive_oil = false;
     tags.is_pitta = false; tags.is_houmous_licensing_bread = false;
     tags.is_bread_any = false; tags.is_bread_naan = false; tags.is_bread_naan_spread = false;
   }
@@ -2540,9 +2541,10 @@ for(const n of mainNames){
   const houmous_without_oil_count = tagsList.filter(t => t.is_houmous_without_olive_oil).length;
   if(houmous_without_oil_count > 0 && (pitta_count + houmous_bread_count + oatcakes_count) === 0) return false;
 
-  // Oatcakes only license houmous in its minus-olive-oil form.
-  const houmous_not_oil_free_count = tagsList.filter(t => t.is_houmous && !t.is_houmous_without_olive_oil).length;
-  if(houmous_not_oil_free_count > (pitta_count + pasta_base_count + salad_count + houmous_bread_count)) return false;
+  // Oatcakes license any houmous except one still named "... with olive oil"
+  // (houmous listed without olive oil, or with the olive oil stripped, is fine).
+  const houmous_with_oil_count = tagsList.filter(t => t.is_houmous && t.is_houmous_with_olive_oil).length;
+  if(houmous_with_oil_count > (pitta_count + pasta_base_count + salad_count + houmous_bread_count)) return false;
   if(houmous_count > (pitta_count + pasta_base_count + salad_count + houmous_bread_count + oatcakes_count)) return false;
 
   const olive_count = tagsList.filter(t => t.is_olive_spread).length;
