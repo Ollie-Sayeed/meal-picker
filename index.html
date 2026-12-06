@@ -2546,6 +2546,8 @@ for(const n of mainNames){
   const houmous_with_oil_count = tagsList.filter(t => t.is_houmous && t.is_houmous_with_olive_oil).length;
   if(houmous_with_oil_count > (pitta_count + pasta_base_count + salad_count + houmous_bread_count)) return false;
   if(houmous_count > (pitta_count + pasta_base_count + salad_count + houmous_bread_count + oatcakes_count)) return false;
+  // Oatcakes are never allowed on their own: they need a houmous they can take.
+  if(oatcakes_count > 0 && (houmous_count - houmous_with_oil_count) === 0) return false;
 
   const olive_count = tagsList.filter(t => t.is_olive_spread).length;
   if(olive_count>0){
