@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-08T06:47:47.869Z",
+  "saved_at_iso": "2026-12-08T06:48:31.493Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -969,11 +969,7 @@
       "Vegan scallion pancake wrap (Cambridge),400,2,3,1,8,Cambridge,",
       "Vegan banh mi (Cambridge),380,1.5,6,1.2,8,Cambridge,",
       "Vegan jianbing (Cambridge),350,1.5,3,1,8,Cambridge,",
-      "Vegan hot dry noodles (Cambridge),450,2.5,3,1.2,8,Cambridge,",
-      "Large original falafel wrap (Cambridge),500,2,4,1.2,8,Cambridge,",
-      "Large classic falafel wrap (Cambridge),520,2.5,4,1.2,8,Cambridge,",
-      "Large fiery falafel wrap (Cambridge),520,2.5,5,1.4,8.5,Cambridge,",
-      "Large rainbow falafel wrap (Cambridge),530,2.5,6,1.3,8.5,Cambridge,"
+      "Vegan hot dry noodles (Cambridge),450,2.5,3,1.2,8,Cambridge,"
     ],
     "restaurantDate": "2026-12-08",
     "prepText": [
