@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-08T07:33:29.016Z",
+  "saved_at_iso": "2026-12-08T18:54:02.135Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -964,14 +964,8 @@
       "Large classic plant-based veg supreme (Pizza Hut),1642,37,21,7.9,12.00,Pizza Hut,",
       "Large pan plant-based veg supreme (Pizza Hut),2186,40,16,8.6,12.00,Pizza Hut,"
     ],
-    "restaurantItemsText": [
-      "Cheap food",
-      "Vegan scallion pancake wrap (Cambridge),400,2,3,1,8,Cambridge,",
-      "Vegan banh mi (Cambridge),380,1.5,6,1.2,8,Cambridge,",
-      "Vegan jianbing (Cambridge),350,1.5,3,1,8,Cambridge,",
-      "Vegan hot dry noodles (Cambridge),450,2.5,3,1.2,8,Cambridge,"
-    ],
-    "restaurantDate": "2026-12-08",
+    "restaurantItemsText": "",
+    "restaurantDate": "",
     "prepText": [
       "Diet Plant protein drink,92,0.2,0.1,0.86,0.93,other,",
       "Lotus Biscoff,74,1.2,6,0.14,0.11,other,",
