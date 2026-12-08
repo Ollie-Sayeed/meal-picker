@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-08T07:31:46.781Z",
+  "saved_at_iso": "2026-12-08T07:31:50.233Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -987,6 +987,7 @@
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
       "Sainsbury's Parmesan twists,497,16.4,3.7,1.74,2.15,Sainsbury's,",
       "Savoury poppy twists,512,16.6,3.1,1.62,2.15,Sainsbury's,",
+      "Savoury rosemary bites,559,24.7,2.3,1.48,2.1,Sainsbury's,",
       ""
     ],
     "frozenText": [
