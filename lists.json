@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-08T06:53:30.501Z",
+  "saved_at_iso": "2026-12-08T07:31:46.781Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -985,6 +985,8 @@
       "Caramelised biscuit boulders,571.5,0.45,28.05,0.75,0.885,Sainsbury's,",
       "Sainsbury's honey roasted cashews,296,3.45,6.85,0.155,0.95,Sainsbury's,",
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
+      "Sainsbury's Parmesan twists,497,16.4,3.7,1.74,2.15,Sainsbury's,",
+      "Savoury poppy twists,512,16.6,3.1,1.62,2.15,Sainsbury's,",
       ""
     ],
     "frozenText": [
