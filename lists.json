@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-11T07:05:08.831Z",
+  "saved_at_iso": "2026-12-11T07:05:42.970Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -993,10 +993,10 @@
       "Bacon crispies,96,0.4,0.5,0.2,0.2,Sainsbury's,"
     ],
     "proteinSaltVersion": "low",
-    "sortMode": "item_count",
+    "sortMode": "price",
     "prioritiseRestaurant": false,
     "prioritisePrep": false,
-    "treatCombosAsSingle": true,
+    "treatCombosAsSingle": false,
     "requirePrepCheck": false,
     "includeOliveOilCheck": false,
     "includeSpreadCheck": true,
