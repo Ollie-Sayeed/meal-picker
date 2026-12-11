@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-11T07:06:31.998Z",
+  "saved_at_iso": "2026-12-11T16:20:01.674Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -964,8 +964,21 @@
       "Large classic plant-based veg supreme (Pizza Hut),1642,37,21,7.9,12.00,Pizza Hut,",
       "Large pan plant-based veg supreme (Pizza Hut),2186,40,16,8.6,12.00,Pizza Hut,"
     ],
-    "restaurantItemsText": "",
-    "restaurantDate": "",
+    "restaurantItemsText": [
+      "Cheap food",
+      "Salad in pitta (Herts Plaice),220,0.4,3,0.6,4,Herts Plaice,",
+      "Chips in pitta (Herts Plaice),450,2,2,0.8,4,Herts Plaice,",
+      "Chips in pitta and salad (Herts Plaice),470,2,4,0.8,5,Herts Plaice,",
+      "Vegetarian kebab (Herts Plaice),300,1,5,0.8,4.9,Herts Plaice,",
+      "Hummus with pitta (Herts Plaice),300,1.2,2,0.8,3.5,Herts Plaice,",
+      "Onion rings (Herts Plaice),220,1.5,3,0.6,4,Herts Plaice,",
+      "Garlic mushrooms (Herts Plaice),180,1.5,2,0.5,4.9,Herts Plaice,",
+      "Small chips (Herts Plaice),350,1.5,0.5,0.3,3.2,Herts Plaice,",
+      "Small chips with curry sauce (Herts Plaice),430,2,3,1,5.7,Herts Plaice,",
+      "Large chips (Herts Plaice),550,2.5,1,0.5,4.2,Herts Plaice,",
+      "Large chips with curry sauce (Herts Plaice),630,3,3.5,1.2,6.7,Herts Plaice,"
+    ],
+    "restaurantDate": "2026-12-11",
     "prepText": [
       "Diet Plant protein drink,92,0.2,0.1,0.86,0.93,other,",
       "Lotus Biscoff,74,1.2,6,0.14,0.11,other,",
