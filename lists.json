@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-10T07:43:29.657Z",
+  "saved_at_iso": "2026-12-11T06:58:36.054Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -980,7 +980,6 @@
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,"
     ],
     "frozenText": [
-      "Frozen chopped spinach,20,0.1,0.4,0.08,0.14,Sainsbury's,",
       "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
       "Frozen sliced carrots,30,0.1,3.8,0.03,0.09,Sainsbury's,",
       ""
