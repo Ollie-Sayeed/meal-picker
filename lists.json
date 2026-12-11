@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-11T06:59:51.122Z",
+  "saved_at_iso": "2026-12-11T07:01:53.781Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -977,7 +977,9 @@
       "Sainsbury's multigrain baguette,322,0.4,3,1.16,1,Sainsbury's,",
       "King Pot Noodle Bombay Bad Boy,522,2.2,3.2,1.6,1.4,other,",
       "Sainsbury's honey roasted cashews,296,3.45,6.85,0.155,0.95,Sainsbury's,",
-      "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,"
+      "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
+      "Masala naan,368,0.7,1.7,0.86,1.25,Sainsbury's,",
+      ""
     ],
     "frozenText": [
       "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
