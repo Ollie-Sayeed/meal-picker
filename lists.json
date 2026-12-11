@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-11T06:58:51.410Z",
+  "saved_at_iso": "2026-12-11T06:59:51.122Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -988,8 +988,7 @@
       "Advent chocolate,20,0.9,1,0,0,other,",
       "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,",
       "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,",
-      "Bacon crispies,96,0.4,0.5,0.2,0.2,Sainsbury's,",
-      ""
+      "Bacon crispies,96,0.4,0.5,0.2,0.2,Sainsbury's,"
     ],
     "proteinSaltVersion": "low",
     "sortMode": "item_count",
