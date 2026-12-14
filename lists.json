@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-14T21:33:18.868Z",
+  "saved_at_iso": "2026-12-14T21:33:50.253Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -988,9 +988,9 @@
     ],
     "snacksTodayText": [
       "Advent chocolate,20,0.9,1,0,0,other,",
-      "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,",
-      "Kettle lightly salted,129,0.5,0.1,0.2,0.53,other,",
-      "Bacon crispies,96,0.4,0.5,0.2,0.2,Sainsbury's,",
+      "Walkers hot honey,128,0.5,0.7,0.14,0.37,other,",
+      "Onion rings,94,0.4,1.1,0.22,0.2,Sainsbury's,",
+      "Ready salted,136,0.8,0.5,0.5,0.18,Sainsbury's,",
       ""
     ],
     "proteinSaltVersion": "low",
