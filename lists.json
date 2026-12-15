@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-15T16:16:17.787Z",
+  "saved_at_iso": "2026-12-15T16:16:28.235Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -964,35 +964,8 @@
       "Large classic plant-based veg supreme (Pizza Hut),1642,37,21,7.9,12.00,Pizza Hut,",
       "Large pan plant-based veg supreme (Pizza Hut),2186,40,16,8.6,12.00,Pizza Hut,"
     ],
-    "restaurantItemsText": [
-      "Cheap food",
-      "",
-      "Come up with quick calorie and nutrition estimates for each of these items from different food places. No searching, just estimate. Use the low end of the plausible range in each case. Give me this list again in exactly this form with the XXX placeholders replaced with calorie amounts, and the zeroes replaced with estimates for saturated fat, sugar and salt in grams. Replace the word “Cheese” or “cheese” with “Savoury” or “savoury” (matching case). Add a title “Cheap food” in the first line.",
-      "",
-      "Small chips (The Captain’s),XXX,0,0,0,3.7,The Captain’s,",
-      "Large chips (The Captain’s),XXX,0,0,0,5.25,The Captain’s,",
-      "Small chips with curry sauce (The Captain’s),XXX,0,0,0,6.3,The Captain’s,",
-      "Large chips with curry sauce (The Captain’s),XXX,0,0,0,7.85,The Captain’s,",
-      "Half small chips with full curry sauce (The Captain’s),XXX,0,0,0,4.45,The Captain’s,",
-      "Half large chips with full curry sauce (The Captain’s),XXX,0,0,0,5.23,The Captain’s,",
-      "Chip butty (The Captain’s),XXX,0,0,0,3.5,The Captain’s,",
-      "Battered Mars bar (The Captain’s),XXX,0,0,0,3,The Captain’s,",
-      "Ten onion rings (The Captain’s),XXX,0,0,0,2.95,The Captain’s,",
-      "Salad in pitta (Herts Plaice),XXX,0,0,0,4,Herts Plaice,",
-      "Chips in pitta (Herts Plaice),XXX,0,0,0,4,Herts Plaice,",
-      "Chips in pitta and salad (Herts Plaice),XXX,0,0,0,5,Herts Plaice,",
-      "Vegetarian kebab (Herts Plaice),XXX,0,0,0,4.9,Herts Plaice,",
-      "Hummus with pitta (Herts Plaice),XXX,0,0,0,3.5,Herts Plaice,",
-      "Onion rings (Herts Plaice),XXX,0,0,0,4,Herts Plaice,",
-      "Garlic mushrooms (Herts Plaice),XXX,0,0,0,4.9,Herts Plaice,",
-      "Small chips (Herts Plaice),XXX,0,0,0,3.2,Herts Plaice,",
-      "Small chips with curry sauce (Herts Plaice),XXX,0,0,0,5.7,Herts Plaice,",
-      "Large chips (Herts Plaice),XXX,0,0,0,4.2,Herts Plaice,",
-      "Large chips with curry sauce (Herts Plaice),XXX,0,0,0,6.7,Herts Plaice,",
-      "Veggie burger (The Captain’s),XXX,0,0,0,5.5,The Captain’s,",
-      ""
-    ],
-    "restaurantDate": "2026-12-15",
+    "restaurantItemsText": "",
+    "restaurantDate": "",
     "prepText": [
       "Diet Plant protein drink,92,0.2,0.1,0.86,0.93,other,",
       "Lotus Biscoff,74,1.2,6,0.14,0.11,other,",
