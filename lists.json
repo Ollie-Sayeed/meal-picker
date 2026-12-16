@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-16T06:27:37.246Z",
+  "saved_at_iso": "2026-12-16T06:27:52.771Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -1011,8 +1011,8 @@
     "proteinSaltVersion": "low",
     "sortMode": "item_count",
     "prioritiseRestaurant": false,
-    "prioritisePrep": true,
-    "treatCombosAsSingle": false,
+    "prioritisePrep": false,
+    "treatCombosAsSingle": true,
     "requirePrepCheck": false,
     "includeOliveOilCheck": false,
     "includeSpreadCheck": false,
