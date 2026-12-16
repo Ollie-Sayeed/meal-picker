@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-16T06:27:27.391Z",
+  "saved_at_iso": "2026-12-16T06:27:37.246Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -993,6 +993,7 @@
       "Coco Shreddies,369,0.8,22.2,0.61,0.58,other,",
       "Moorish hot honey drizzle smoked houmous with olive oil,606,5.9,7.2,2.71,3,Sainsbury's,",
       "Moorish smoked houmous with olive oil,482,4.8,1.5,1.51,1.87,Sainsbury's,",
+      "Rough oatcakes,276,3.6,3,0.9,0.38,Sainsbury's,",
       ""
     ],
     "frozenText": [
@@ -1010,7 +1011,7 @@
     "proteinSaltVersion": "low",
     "sortMode": "item_count",
     "prioritiseRestaurant": false,
-    "prioritisePrep": false,
+    "prioritisePrep": true,
     "treatCombosAsSingle": false,
     "requirePrepCheck": false,
     "includeOliveOilCheck": false,
