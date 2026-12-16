@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-16T06:25:05.801Z",
+  "saved_at_iso": "2026-12-16T06:25:44.631Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -964,8 +964,20 @@
       "Large classic plant-based veg supreme (Pizza Hut),1642,37,21,7.9,12.00,Pizza Hut,",
       "Large pan plant-based veg supreme (Pizza Hut),2186,40,16,8.6,12.00,Pizza Hut,"
     ],
-    "restaurantItemsText": "",
-    "restaurantDate": "",
+    "restaurantItemsText": [
+      "Cheap food",
+      "Savoury straw (market),100,3,0.3,0.2,1.5,market,",
+      "Four savoury straws (market),400,12,1.2,0.8,5,market,",
+      "Savoury scone (market),220,5,1.5,0.6,2.5,market,",
+      "Vegetable samosa (market),150,1,1.5,0.4,2,market,",
+      "Pain au chocolat (market),250,7,8,0.4,2.5,market,",
+      "Croissant (market),200,6,3,0.4,2.2,market,",
+      "Six inch tomato and savoury focaccia (market),280,3,2,0.8,3,market,",
+      "Six inch garlic and savoury focaccia (market),290,3.5,1,0.8,3,market,",
+      "Six inch onion and savoury focaccia (market),290,3,3,0.8,3,market,",
+      "Nine inch onion and savoury focaccia (market),500,5.5,5,1.4,5,market,"
+    ],
+    "restaurantDate": "2026-12-16",
     "prepText": [
       "Diet Plant protein drink,92,0.2,0.1,0.86,0.93,other,",
       "Lotus Biscoff,74,1.2,6,0.14,0.11,other,",
