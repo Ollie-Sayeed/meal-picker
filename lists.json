@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-18T06:38:29.924Z",
+  "saved_at_iso": "2026-12-18T21:27:45.126Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -977,7 +977,8 @@
       "King Pot Noodle Bombay Bad Boy,522,2.2,3.2,1.6,1.4,other,",
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
       "Coco Shreddies,369,0.8,22.2,0.61,0.58,other,",
-      ""
+      "One Pringle,10,0,0,0,0,Waitrose,",
+      "Two Pringles,10,0,0,0,0,Waitrose,"
     ],
     "frozenText": [
       "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
