@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-18T21:29:08.887Z",
+  "saved_at_iso": "2026-12-18T21:31:02.243Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -977,12 +977,12 @@
       "King Pot Noodle Bombay Bad Boy,522,2.2,3.2,1.6,1.4,other,",
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
       "Coco Shreddies,369,0.8,22.2,0.61,0.58,other,",
-      "One Pringle,10,0,0,0,0,Waitrose,",
-      "Two Pringles,20,0,0,0,0,Waitrose,",
-      "Three Pringles,30,0,0,0,0,Waitrose,",
-      "Four Pringles,40,0,0,0,0,Waitrose,",
-      "Five Pringles,50,0,0,0,0,Waitrose,",
-      "Six Pringles,60,0,0,0,0,Waitrose,",
+      "One Pringle,10,0,0,0,0.03,Waitrose,",
+      "Two Pringles,20,0,0,0,0.06,Waitrose,",
+      "Three Pringles,30,0,0,0,0.09,Waitrose,",
+      "Four Pringles,40,0,0,0,0.12,Waitrose,",
+      "Five Pringles,50,0,0,0,0.15,Waitrose,",
+      "Six Pringles,60,0,0,0,0.18,Waitrose,",
       "Seven Pringles,70,0,0,0,0,Waitrose,",
       "Eight Pringles,80,0,0,0,0,Waitrose,",
       "Nine Pringles,90,0,0,0,0,Waitrose,",
