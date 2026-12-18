@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-18T21:27:56.684Z",
+  "saved_at_iso": "2026-12-18T21:28:13.219Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -979,7 +979,10 @@
       "Coco Shreddies,369,0.8,22.2,0.61,0.58,other,",
       "One Pringle,10,0,0,0,0,Waitrose,",
       "Two Pringles,20,0,0,0,0,Waitrose,",
-      ""
+      "Three Pringles,30,0,0,0,0,Waitrose,",
+      "Four Pringles,40,0,0,0,0,Waitrose,",
+      "Five Pringles,50,0,0,0,0,Waitrose,",
+      "Five Pringles,50,0,0,0,0,Waitrose,"
     ],
     "frozenText": [
       "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
