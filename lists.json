@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-18T21:31:52.374Z",
+  "saved_at_iso": "2026-12-19T07:11:14.327Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -976,12 +976,7 @@
       "Sainsbury's multigrain baguette,322,0.4,3,1.16,1,Sainsbury's,",
       "King Pot Noodle Bombay Bad Boy,522,2.2,3.2,1.6,1.4,other,",
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
-      "Coco Shreddies,369,0.8,22.2,0.61,0.58,other,",
-      "One Pringle,10,0,0,0,0.03,Waitrose,",
-      "Two Pringles,20,0,0,0,0.06,Waitrose,",
-      "Four Pringles,40,0,0,0,0.12,Waitrose,",
-      "Eight Pringles,80,0,0,0,0.24,Waitrose,",
-      "Sixteen Pringles,80,0,0,0,0.48,Waitrose,"
+      "Coco Shreddies,369,0.8,22.2,0.61,0.58,other,"
     ],
     "frozenText": [
       "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
