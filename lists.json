@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-21T07:27:56.149Z",
+  "saved_at_iso": "2026-12-21T07:47:05.633Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -977,7 +977,10 @@
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
       "Nairn's chocolate chip oat biscuit breaks,192,3.6,8.4,0.44,0.56,other,",
       "Bake at home white baguette,324,0.4,4,1.22,1,Sainsbury's,",
-      ""
+      "One Pringle,10,0,0,0,0.03,Waitrose,",
+      "Two Pringles,20,0,0,0,0.06,Waitrose,",
+      "Four Pringles,40,0,0,0,0.12,Waitrose,",
+      "Eight Pringles,40,0,0,0,0.12,Waitrose,"
     ],
     "frozenText": [
       "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
