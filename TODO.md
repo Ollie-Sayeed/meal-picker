@@ -34,9 +34,8 @@ From the 2026-11-08 review:
 - [x] 2026-11-08 – Default breakfast is now the M&S maple syrup porridge.
 - [x] 2026-11-08 – Salad: "Lambs lettuce" now counts as salad; "Four bean salad" no longer does (one shared rule).
 - [x] 2026-11-08 – No shops ticked = no shopping: only pre-purchased items, fast food and restaurant food
-  (plus always-at-home items – olive spread, burger relish, olive oil, Lotus Biscoff – and toast/crumpets/muffins
+  (plus always-at-home items – olive spread, burger relish, olive oil – and toast/crumpets/muffins
   if allowed; no avocado add-ons).
-- [x] 2026-11-08 – Plain Lotus Biscoff is always available (treated as permanently pre-purchased).
 - [x] 2026-11-08 – Sort options unbundled: "Prioritise restaurant food" and "Prioritise pre-purchased items" tickboxes
   (ranked first), then Item count or Price; results always displayed in price order. Allowed toast/crumpets/muffins
   stay £0 and count as pre-purchased.
@@ -52,3 +51,5 @@ From the 2026-11-08 review:
   and restaurant dishes are never grouped/collapsed with shop items.
 - [x] 2026-11-09 – Phone results shown as cards (items full width, labelled £/kcal/sat fat/sugars/salt underneath)
   instead of a squeezed table.
+- [x] 2026-12-21 – Lotus Biscoff biscuits are no longer treated as permanently in stock (only via the pre-purchased list);
+  the spread on toast/crumpets/muffins is unchanged.
