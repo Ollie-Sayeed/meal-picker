@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-21T07:47:05.633Z",
+  "saved_at_iso": "2026-12-21T07:47:12.030Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -980,7 +980,7 @@
       "One Pringle,10,0,0,0,0.03,Waitrose,",
       "Two Pringles,20,0,0,0,0.06,Waitrose,",
       "Four Pringles,40,0,0,0,0.12,Waitrose,",
-      "Eight Pringles,40,0,0,0,0.12,Waitrose,"
+      "Eight Pringles,80,0,0,0,0.24,Waitrose,"
     ],
     "frozenText": [
       "Frozen button sprouts,31,0.2,2.4,0.01,0.14,Sainsbury's,",
