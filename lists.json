@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-21T07:47:12.030Z",
+  "saved_at_iso": "2026-12-21T21:09:38.274Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -964,8 +964,15 @@
       "Large classic plant-based veg supreme (Pizza Hut),1642,37,21,7.9,12.00,Pizza Hut,",
       "Large pan plant-based veg supreme (Pizza Hut),2186,40,16,8.6,12.00,Pizza Hut,"
     ],
-    "restaurantItemsText": "",
-    "restaurantDate": "",
+    "restaurantItemsText": [
+      "Bristol food",
+      "Chip butty (Bristol),380,1.8,2.5,0.8,6,Bristol,",
+      "Curry sauce and chips (Bristol),440,2,3.5,1.2,6,Bristol,",
+      "Mushrooms and chips (Bristol),550,3,2,0.9,8,Bristol,",
+      "Vege samosa and chips (Bristol),500,2.7,2,0.8,7,Bristol,",
+      "Onion rings and chips (Bristol),570,2.8,3,1,7.5,Bristol,"
+    ],
+    "restaurantDate": "2026-12-21",
     "prepText": [
       "Diet Plant protein drink,92,0.2,0.1,0.86,0.93,other,",
       "Lotus Biscoff,74,1.2,6,0.14,0.11,other,",
