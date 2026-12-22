@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-21T21:10:20.266Z",
+  "saved_at_iso": "2026-12-22T06:29:54.579Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -966,13 +966,13 @@
     ],
     "restaurantItemsText": [
       "Bristol food",
-      "Chip butty (Bristol),380,1.8,2.5,0.8,6,Bristol,",
-      "Curry sauce and chips (Bristol),440,2,3.5,1.2,6,Bristol,",
-      "Mushrooms and chips (Bristol),550,3,2,0.9,8,Bristol,",
-      "Vege samosa and chips (Bristol),500,2.7,2,0.8,7,Bristol,",
-      "Onion rings and chips (Bristol),570,2.8,3,1,7.5,Bristol,"
+      "Chip butty (Bristol),650,2,4,1.5,6,Bristol,",
+      "Curry sauce and chips (Bristol),600,2,4,2,6,Bristol,",
+      "Mushrooms and chips (Bristol),550,2,4,1.5,8,Bristol,",
+      "Vege samosa and chips (Bristol),650,3,3,1.5,7,Bristol,",
+      "Onion rings and chips (Bristol),750,4,5,2,7.5,Bristol,"
     ],
-    "restaurantDate": "2026-12-21",
+    "restaurantDate": "2026-12-22",
     "prepText": [
       "Diet Plant protein drink,92,0.2,0.1,0.86,0.93,other,",
       "Lotus Biscoff,74,1.2,6,0.14,0.11,other,",
