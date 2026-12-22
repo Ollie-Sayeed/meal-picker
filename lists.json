@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-22T20:23:00.336Z",
+  "saved_at_iso": "2026-12-22T20:26:54.572Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -621,6 +621,18 @@
       "Savoury rosemary bites,559,24.7,2.3,1.48,2.1,Sainsbury’s,",
       "Sainsbury's savoury chilli biscuits,537,22.6,1.0,1.50,2.15,Sainsbury's,",
       "Savoury nibbles selection,572,16.9,4,1.91,2.4,Sainsbury’s,",
+      "Tandoori garlic and coriander naan,351,0.6,2.2,0.86,1.4,Waitrose,",
+      "Tandoori plain naan,368,0.7,1.8,0.87,1.4,Waitrose,",
+      "Tandoori mini naans x2,424,0.8,2.2,1,2,Waitrose,",
+      "Waitrose garlic and coriander naan,292,0.6,2.9,0.87,0.68,Waitrose,",
+      "Waitrose plain naan,294,0.4,4,0.95,0.68,Waitrose,",
+      "Cacio e pepe straws,422,20,0.45,1.45,2.1,Waitrose,",
+      "Roka savoury crispies,570,23,1.1,2.3,2.45,Waitrose,",
+      "Roka savoury sticks,569,23,1.1,2.4,2.45,Waitrose,",
+      "Waitrose savoury poppy twists,634,22,4.5,2.175,2.7,Waitrose,",
+      "Savoury black pepper crispies,404,18,2,1.32,3.15,Waitrose,",
+      "Waitrose savoury twists,629,21.13,5,2.04,2,Waitrose,",
+      "Waitrose mini savoury twists,629,21.13,5,2.04,1.9,Waitrose,",
       "Chilli and sesame noodle box,408,1.8,4.8,1.44,2.6,M&S,",
       "Satay noodle box,495,8.4,8.4,2.04,2.5,M&S,",
       "Chow mein noodle box,387,1.5,7.8,1.95,2.5,M&S,",
