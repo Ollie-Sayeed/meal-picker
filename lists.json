@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2026-12-22T06:34:17.007Z",
+  "saved_at_iso": "2026-12-22T12:25:53.456Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -995,7 +995,6 @@
       ""
     ],
     "snacksTodayText": [
-      "Advent chocolate,20,0.9,1,0,0,other,",
       "Walkers hot honey,128,0.5,0.7,0.14,0.37,other,",
       "Onion rings,94,0.4,1.1,0.22,0.2,Sainsbury's,",
       "Ready salted,136,0.8,0.5,0.5,0.18,Sainsbury's,",
