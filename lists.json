@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2027-01-01T21:51:21.913Z",
+  "saved_at_iso": "2027-01-01T21:51:29.625Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -1008,7 +1008,7 @@
     "treatCombosAsSingle": false,
     "requirePrepCheck": false,
     "includeOliveOilCheck": false,
-    "includeSpreadCheck": true,
-    "includeAvocadoCheck": false
+    "includeSpreadCheck": false,
+    "includeAvocadoCheck": true
   }
 }
