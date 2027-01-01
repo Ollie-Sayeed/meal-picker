@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2027-01-01T08:39:24.593Z",
+  "saved_at_iso": "2027-01-01T08:39:46.480Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -1010,6 +1010,7 @@
       "King Pot Noodle Bombay Bad Boy,522,2.2,3.2,1.6,1.4,other,",
       "Penguin Mint,130,3.8,10.2,0.05,0.29,Sainsbury's,",
       "Nairn's chocolate chip oat biscuit breaks,192,3.6,8.4,0.44,0.56,other,",
+      "Sainsbury's frosted flakes,396,0.6,26.9,0.7,0.19,Sainsbury's,",
       ""
     ],
     "frozenText": [
