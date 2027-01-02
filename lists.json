@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "saved_at_iso": "2027-01-02T07:17:01.338Z",
+  "saved_at_iso": "2027-01-02T07:17:23.471Z",
   "form": {
     "itemsText": [
       "Meal items",
@@ -990,7 +990,8 @@
       "Nairn's chocolate chip oat biscuit breaks,192,3.6,8.4,0.44,0.56,other,",
       "Sainsbury's frosted flakes,396,0.6,26.9,0.7,0.19,Sainsbury's,",
       "Divine chocolate coins x2,48,0,0,0,0,other,",
-      "Hotel Chocolat baton",
+      "Hotel Chocolat baton,46,0,0,0,0,other,",
+      "Belgian dark chocolate,147,0,0,0,0,other,",
       ""
     ],
     "frozenText": [
