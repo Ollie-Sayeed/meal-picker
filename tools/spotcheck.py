@@ -40,6 +40,12 @@ def load():
     return good, bad
 
 
+def pool(cat, good, bad):
+    """Rows eligible for sampling: active rows, including broken ones, without duplicates."""
+    rows = [g[1] for g in good if g[0] == cat] + [r for c, r in bad if c == cat]
+    return list({norm(r): r for r in rows if not r.startswith("!")}.values())
+
+
 def load_log():
     return json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {"checks": []}
 
@@ -82,11 +88,11 @@ def latest():
 
 
 def sample(pct, seed):
-    good, _ = load()
+    good, bad = load()
     done, today = latest(), datetime.date.today()
     rng = random.Random(seed)
     for cat in CATS:
-        rows = list({norm(g[1]): g[1] for g in good if g[0] == cat and not g[1].startswith("!")}.values())
+        rows = pool(cat, good, bad)
         n = min(len(rows), max(MIN_PER_CAT, math.ceil(len(rows) * pct / 100)))
         rng.shuffle(rows)
         def rank(r):
@@ -113,10 +119,10 @@ def record(path):
 
 
 def status():
-    good, _ = load()
+    good, bad = load()
     done = latest()
     for cat in CATS:
-        rows = {norm(g[1]) for g in good if g[0] == cat and not g[1].startswith("!")}
+        rows = {norm(r) for r in pool(cat, good, bad)}
         n = collections.Counter(done[(cat, r)]["status"] for r in rows if (cat, r) in done)
         print(f"{cat}: {sum(n.values())}/{len(rows)} checked {dict(n)}")
 
