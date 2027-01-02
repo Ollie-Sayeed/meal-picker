@@ -16,3 +16,7 @@ A single-page meal planning tool: everything (HTML, CSS, JS) lives in `index.htm
 ## To-do list
 - `TODO.md` holds the user's backlog of tasks. When asked "what's next" or to add/finish a task,
   read and update it (tick items off into "Done" with the date).
+
+## Spot checks
+- To verify nutrition figures and prices, follow `.claude/skills/spot-check/SKILL.md`. It uses `tools/spotcheck.py`
+  and logs results in `checks.json` (kept separate because the site rewrites `lists.json`).
