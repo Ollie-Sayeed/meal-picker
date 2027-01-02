@@ -6,7 +6,8 @@ description: Verify a random sample of the meal picker's nutrition figures and p
 # Spot check
 
 1. Pull the latest default branch (the live site commits `lists.json` there).
-2. Run `python3 tools/spotcheck.py sample` (about 5% of each of the five lists, minimum 3, unchecked rows first).
+2. Run `python3 tools/spotcheck.py sample` (about 5% of each of the five lists, minimum 3).
+   Every round is an independent random sample of the current lists: keep no record of what was checked before.
    The main aim is catching recipe changes and price rises. Broken rows and typos are low priority: deal with them
    when they come up in a sample. Don't report `scan` output unless the user asks for it.
 3. Verify each sampled row using the conventions below.
@@ -16,11 +17,6 @@ description: Verify a random sample of the meal picker's nutrition figures and p
 6. Never change `lists.json` automatically. Only flag suggested changes: the user reviews each one and may overrule it.
    Edit a row only if the user explicitly asks for that change after seeing it; then pull first, change only the
    agreed rows and keep valid JSON.
-7. Log every sampled row with `python3 tools/spotcheck.py record FILE`, after the user has responded to the suggestions.
-   For a corrected row, log the NEW text (a row that doesn't match its log entry counts as unchecked). If the user
-   overrules a suggestion, log the existing row as `ok` with their reason in the note, and don't raise it again unless
-   the source changes. Rows the user hasn't decided on are `unverified`. Commit `checks.json` and get it onto the
-   default branch (with the user's permission), or later sessions won't see it.
 
 ## Conventions (from the user)
 
@@ -55,4 +51,3 @@ description: Verify a random sample of the meal picker's nutrition figures and p
 - **Subway:** basic unmodified sandwich of each type from the website. A slight underestimate is accepted.
 - **Domino's and Pizza Hut prices:** branch-specific deals at Hoddesdon, never regular menu prices. Don't judge them
   against menu prices. Check nutrition as usual, and list any sampled rows for the user to check the price manually.
-  Until they reply, log the row as `unverified` with a note saying what was checked.

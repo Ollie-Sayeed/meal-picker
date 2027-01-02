@@ -2,18 +2,14 @@
 """Spot checks for lists.json. Never edits lists.json.
 
   spotcheck.py scan                     flag suspicious rows across all lists
-  spotcheck.py sample [--pct 5] [--seed N]   draw a round (never-checked rows first)
-  spotcheck.py record FILE              log results: JSON list of {category,row,status,source,note}
-  spotcheck.py status                   coverage so far
+  spotcheck.py sample [--pct 5] [--seed N]   draw an independent random sample from every list
 """
-import argparse, collections, datetime, json, math, pathlib, random, re, statistics
+import argparse, json, math, pathlib, random, re, statistics
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LISTS, LOG = ROOT / "lists.json", ROOT / "checks.json"
+LISTS = ROOT / "lists.json"
 CATS = {"main": "itemsText", "snacks": "snackItemsText", "nuts": "nutsItemsText",
         "cereal": "cerealItemsText", "fast food": "fastFoodItemsText"}
-STATUSES = {"ok", "corrected", "discontinued", "unverified"}
-RECHECK_DAYS = 180
 MIN_PER_CAT = 3
 
 
@@ -44,10 +40,6 @@ def pool(cat, good, bad):
     """Rows eligible for sampling: active rows, including broken ones, without duplicates."""
     rows = [g[1] for g in good if g[0] == cat] + [r for c, r in bad if c == cat]
     return list({norm(r): r for r in rows if not r.startswith("!")}.values())
-
-
-def load_log():
-    return json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {"checks": []}
 
 
 def scan():
@@ -82,56 +74,20 @@ def scan():
     print(f"\n{len(good)} usable rows, {len(flags)} flags")
 
 
-def latest():
-    """Latest check per exact row; an edited row no longer matches, so counts as unchecked."""
-    return {(c["category"], norm(c["row"])): c for c in load_log()["checks"]}
-
-
 def sample(pct, seed):
     good, bad = load()
-    done, today = latest(), datetime.date.today()
     rng = random.Random(seed)
     for cat in CATS:
         rows = pool(cat, good, bad)
         n = min(len(rows), max(MIN_PER_CAT, math.ceil(len(rows) * pct / 100)))
-        rng.shuffle(rows)
-        def rank(r):
-            c = done.get((cat, norm(r)))
-            if c is None:
-                return (0, "")
-            age = (today - datetime.date.fromisoformat(c["date"])).days
-            return (1 if age >= RECHECK_DAYS or c["status"] == "unverified" else 2, c["date"])
-        rows.sort(key=rank)
         print(f"\n## {cat} ({n} of {len(rows)})")
-        print("\n".join(rows[:n]))
-
-
-def record(path):
-    new = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
-    for c in new:
-        if c.get("category") not in CATS or c.get("status") not in STATUSES or not c.get("row"):
-            raise SystemExit(f"bad entry: {c}")
-        c.setdefault("date", datetime.date.today().isoformat())
-    log = load_log()
-    log["checks"].extend(new)
-    LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"recorded {len(new)}")
-
-
-def status():
-    good, bad = load()
-    done = latest()
-    for cat in CATS:
-        rows = {norm(r) for r in pool(cat, good, bad)}
-        n = collections.Counter(done[(cat, r)]["status"] for r in rows if (cat, r) in done)
-        print(f"{cat}: {sum(n.values())}/{len(rows)} checked {dict(n)}")
+        print("\n".join(rng.sample(rows, n)))
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("scan"); sub.add_parser("status")
+    sub.add_parser("scan")
     s = sub.add_parser("sample"); s.add_argument("--pct", type=float, default=5); s.add_argument("--seed", type=int)
-    sub.add_parser("record").add_argument("file")
     a = ap.parse_args()
-    {"scan": scan, "status": status, "sample": lambda: sample(a.pct, a.seed), "record": lambda: record(a.file)}[a.cmd]()
+    scan() if a.cmd == "scan" else sample(a.pct, a.seed)

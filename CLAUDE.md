@@ -18,5 +18,5 @@ A single-page meal planning tool: everything (HTML, CSS, JS) lives in `index.htm
   read and update it (tick items off into "Done" with the date).
 
 ## Spot checks
-- To verify nutrition figures and prices, follow `.claude/skills/spot-check/SKILL.md`. It uses `tools/spotcheck.py`
-  and logs results in `checks.json` (kept separate because the site rewrites `lists.json`).
+- To verify nutrition figures and prices, follow `.claude/skills/spot-check/SKILL.md`. It uses `tools/spotcheck.py`.
+  Each round is an independent random sample; no record of past checks is kept.
