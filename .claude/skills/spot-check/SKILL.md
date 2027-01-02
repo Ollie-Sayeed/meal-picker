@@ -13,9 +13,14 @@ description: Verify a random sample of the meal picker's nutrition figures and p
 4. Ask the user, in one batch, about rows whose product or construction is unclear. Add lasting answers to this file.
 5. Report which look good and which need editing: old row, corrected row, reason, source link.
    Keep "could not verify" separate; never present it as OK.
-6. Edit `lists.json` only after the user approves. Pull again first, change only those rows, keep valid JSON.
-7. Log every sampled row with `python3 tools/spotcheck.py record FILE`. For a corrected row, log the NEW text
-   (an edited row that doesn't match its log entry counts as unchecked). Commit `checks.json`.
+6. Never change `lists.json` automatically. Only flag suggested changes: the user reviews each one and may overrule it.
+   Edit a row only if the user explicitly asks for that change after seeing it; then pull first, change only the
+   agreed rows and keep valid JSON.
+7. Log every sampled row with `python3 tools/spotcheck.py record FILE`, after the user has responded to the suggestions.
+   For a corrected row, log the NEW text (a row that doesn't match its log entry counts as unchecked). If the user
+   overrules a suggestion, log the existing row as `ok` with their reason in the note, and don't raise it again unless
+   the source changes. Rows the user hasn't decided on are `unverified`. Commit `checks.json` and get it onto the
+   default branch (with the user's permission), or later sessions won't see it.
 
 ## Conventions (from the user)
 
